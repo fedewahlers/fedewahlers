@@ -24,4 +24,4 @@ Private repos are client or product work — happy to walk through the architect
 
 #### Work with me
 Open to remote contracts: part-time IT admin, Microsoft 365 / AD projects, monitoring setups and automation.
-📫 [fedewahlers@gmail.com](mailto:fedewahlers@gmail.com) · [LinkedIn](https://www.linkedin.com/in/federico-wahlers-989627206/)
+🌐 [Portfolio & case studies](https://fedewahlers.github.io/portfolio/) · 📫 [fedewahlers@gmail.com](mailto:fedewahlers@gmail.com) · [LinkedIn](https://www.linkedin.com/in/federico-wahlers-989627206/)
